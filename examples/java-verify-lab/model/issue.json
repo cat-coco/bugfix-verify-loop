@@ -1,0 +1,9 @@
+{
+  "root_class":"Fees", "root_method":"fee",
+  "repro":{"entry":"preview","cents":10000,"corporate":true,"express":false},
+  "old_fee":60,
+  "shared_rule_scope":"both endpoints must use the same eligibility rule",
+  "entry_routes":{"preview":"/preview","settle":"/settle"},
+  "input_unit":1,
+  "max_cases":100
+}

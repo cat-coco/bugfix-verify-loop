@@ -1,0 +1,10 @@
+{
+  "case_id": "EXL040203_096",
+  "dataset": "synthetic-INSERT_ROW",
+  "request_currency": "USD",
+  "default_currency": "CNY",
+  "original_by_key": {
+    "src-1": "EUR",
+    "src-2": "JPY"
+  }
+}

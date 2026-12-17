@@ -1,0 +1,48 @@
+[
+  {
+    "id": "EXL040203_096",
+    "title": "【即席】新增行数据追溯币种转换-入参Currency非DefaultCurrency，追溯的数据不改变Currency值",
+    "feature_path": [
+      "01 功能测试",
+      "表单扩展层",
+      "EXL04-运行即席",
+      "EXL0402-数据追溯",
+      "EXL040203-合并数据追溯",
+      "后端"
+    ],
+    "platform_automatable": "false",
+    "platform_automated": "false",
+    "preconditions": "1.用户正常登录EFM系统；\n2.用户拥有即席管理权限，拥有数据权限；",
+    "steps": "1、调接口efm/adHocAnalysisService/services/adhocrun/dataTraceFacade/v1/adhoc/cell/trace\n2、 \"displayType\"传\"INSERT_ROW\",Currency传非DefaultCurrency",
+    "expected": "1、返回的来源数据Currency不需要做处理",
+    "source_sha256": "aea443e7f10957f6ac6c0b4963ac0da521c49bf5308204093d743125ee3eafbb",
+    "gaps": [],
+    "mode": "INSERT_ROW",
+    "endpoint": "efm/adHocAnalysisService/services/adhocrun/dataTraceFacade/v1/adhoc/cell/trace",
+    "state": "OFFLINE_CANDIDATE",
+    "live_enabled": false
+  },
+  {
+    "id": "EXL040203_097",
+    "title": "【即席】新增sheet页数据追溯币种转换-入参Currency非DefaultCurrency，追溯的数据不改变Currency值",
+    "feature_path": [
+      "01 功能测试",
+      "表单扩展层",
+      "EXL04-运行即席",
+      "EXL0402-数据追溯",
+      "EXL040203-合并数据追溯",
+      "后端"
+    ],
+    "platform_automatable": "false",
+    "platform_automated": "false",
+    "preconditions": "1.用户正常登录EFM系统；\n2.用户拥有即席管理权限，拥有数据权限；",
+    "steps": "1、调接口efm/adHocAnalysisService/services/adhocrun/dataTraceFacade/v1/adhoc/cell/trace\n2、 \"displayType\"传\"NEW_SHEET\",Currency传非DefaultCurrency",
+    "expected": "1、返回的来源数据Currency不需要做处理",
+    "source_sha256": "6ae0e3bbc0a451b52060f5be91f86eda6af6e49a93a1989b6c891e2fafa19d6c",
+    "gaps": [],
+    "mode": "NEW_SHEET",
+    "endpoint": "efm/adHocAnalysisService/services/adhocrun/dataTraceFacade/v1/adhoc/cell/trace",
+    "state": "OFFLINE_CANDIDATE",
+    "live_enabled": false
+  }
+]

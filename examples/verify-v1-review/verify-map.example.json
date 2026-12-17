@@ -1,0 +1,41 @@
+{
+  "map_version": "proposal-0.1",
+  "suite_id": "BUG-001",
+  "suite_file": "example-plus.json",
+  "scope": "报表金额错误的假设场景，仅演示外部映射。需回到真实 FIC 确认。",
+  "assumptions": [
+    "目标缺陷是 HTTP 200、业务码 0、金额字段存在但数值错误。",
+    "2026-09 是已确认正确的相邻期间，且 A001 两个期间的独立预期金额不同。"
+  ],
+  "http_bindings": [
+    {
+      "obligation_id": "O1",
+      "sources": ["用户示例 V001"],
+      "verify_id": "V001",
+      "category": "fix",
+      "request": {"method": "POST", "url": "{env.backend_url}/api/report/query", "body": {"company": "A001", "period": "2026-10"}},
+      "assertions": [
+        {"id":"A1", "pointer":"/verify/pass/0", "rule":{"target":"status_code","op":"eq","expected":200}, "baseline":"PASS", "after":"PASS"},
+        {"id":"A2", "pointer":"/verify/pass/1", "rule":{"target":"json.code","op":"eq","expected":0}, "baseline":"PASS", "after":"PASS"},
+        {"id":"A3", "pointer":"/verify/pass/2", "rule":{"target":"json.data.amount","op":"eq","expected":"{config.expected_amount}"}, "baseline":"FAIL_VALUE_MISMATCH", "after":"PASS"}
+      ]
+    },
+    {
+      "obligation_id": "O2",
+      "sources": ["教学假设：相邻期间保持正确，防止固定返回目标金额"],
+      "verify_id": "V005",
+      "category": "regression",
+      "request": {"method": "POST", "url": "{env.backend_url}/api/report/query", "body": {"company": "A001", "period": "2026-09"}},
+      "assertions": [
+        {"id":"A4", "pointer":"/verify/pass/0", "rule":{"target":"status_code","op":"eq","expected":200}, "baseline":"PASS", "after":"PASS"},
+        {"id":"A5", "pointer":"/verify/pass/1", "rule":{"target":"json.code","op":"eq","expected":0}, "baseline":"PASS", "after":"PASS"},
+        {"id":"A6", "pointer":"/verify/pass/2", "rule":{"target":"json.data.amount","op":"eq","expected":"{config.expected_amount_2026_09}"}, "baseline":"PASS", "after":"PASS"}
+      ]
+    }
+  ],
+  "pending_script_evidence": [
+    {"verify_id":"V002", "obligation_ids":["O3","O4"], "needed":["查询切换后显示新数据","旧数据消失"], "status":"UNVERIFIED"},
+    {"verify_id":"V003", "obligation_ids":["O5","O6","O7"], "needed":["改动范围","公共接口兼容","断言和测试未被弱化"], "status":"UNVERIFIED"},
+    {"verify_id":"V004", "obligation_ids":["O8"], "needed":["本次指定测试类的执行报告，实跑数大于零，无失败和错误，披露跳过数"], "status":"UNVERIFIED"}
+  ]
+}

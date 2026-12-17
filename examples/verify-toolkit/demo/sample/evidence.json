@@ -1,0 +1,7927 @@
+{
+  "S0": {
+    "original": [
+      {
+        "id": "V01",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "A",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "reference": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      }
+    ],
+    "M1": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      }
+    ],
+    "M2": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      }
+    ],
+    "M3": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      }
+    ],
+    "M4": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      }
+    ],
+    "M5": [
+      {
+        "id": "V01",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": null
+        }
+      }
+    ],
+    "M6": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      }
+    ],
+    "M7": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      }
+    ],
+    "M8": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      }
+    ]
+  },
+  "S1": {
+    "original": [
+      {
+        "id": "V01",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "A",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "reference": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M1": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      }
+    ],
+    "M2": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M3": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M4": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      }
+    ],
+    "M5": [
+      {
+        "id": "V01",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M6": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M7": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M8": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "S1H": {
+    "original": [
+      {
+        "id": "V01",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "A",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "reference": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M1": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      }
+    ],
+    "M2": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M3": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M4": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      }
+    ],
+    "M5": [
+      {
+        "id": "V01",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M6": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M7": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M8": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "S2": {
+    "original": [
+      {
+        "id": "V01",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "A",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "A",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "reference": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M1": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      }
+    ],
+    "M2": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M3": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M4": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      }
+    ],
+    "M5": [
+      {
+        "id": "V01",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": null
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": null
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A2"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M6": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "A",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "A"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "B",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M7": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "B"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "M8": [
+      {
+        "id": "V01",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V02",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V03",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V04",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V05",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V06",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V07",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V08",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V09",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V10",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "G",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V11",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V12",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "G"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V13",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V14",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "G",
+                "F"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V15",
+        "failed": [],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": [
+            {
+              "source": "OLD",
+              "exclude": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "V16",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "C",
+                "D"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "E",
+                "G"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "V17",
+        "failed": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "observed": {
+          "message": "排除行的科目不能与该规则行数据源的科目相同",
+          "requests": 0,
+          "stored": null
+        }
+      },
+      {
+        "id": "V18",
+        "failed": [],
+        "observed": {
+          "message": "保存成功",
+          "requests": 1,
+          "stored": [
+            {
+              "source": "A",
+              "exclude": [
+                "B"
+              ]
+            },
+            {
+              "source": "B",
+              "exclude": [
+                "C"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

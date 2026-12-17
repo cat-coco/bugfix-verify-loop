@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "suite_id": "BUG-001",
+  "description": "示例协议，需替换为真实项目的路径和测试数据",
+  "verifies": [
+    {
+      "id": "V001",
+      "name": "报表查询接口修复验证",
+      "category": "fix",
+      "required": true,
+      "timeout_seconds": 30,
+      "oracle": "预置测试数据及原始缺陷验收规则",
+      "verify": {
+        "type": "http",
+        "request": {
+          "method": "POST",
+          "url": "{env.backend_url}/api/report/query",
+          "body": {
+            "company": "A001",
+            "period": "2026-10"
+          }
+        },
+        "pass": [
+          {
+            "target": "status_code",
+            "op": "eq",
+            "expected": 200
+          },
+          {
+            "target": "json.code",
+            "op": "eq",
+            "expected": 0
+          },
+          {
+            "target": "json.data.amount",
+            "op": "eq",
+            "expected": "{config.expected_amount}"
+          }
+        ],
+        "checks": [
+          "接口返回成功",
+          "金额与独立 fixture 一致"
+        ]
+      }
+    },
+    {
+      "id": "V002",
+      "name": "报表刷新UI验证",
+      "category": "regression",
+      "required": true,
+      "timeout_seconds": 120,
+      "oracle": "预置测试数据及原始缺陷验收规则",
+      "verify": {
+        "type": "playwright",
+        "cmd": [
+          "python",
+          "examples/report_refresh.example.py",
+          "--base-url",
+          "{env.frontend_url}"
+        ],
+        "pass": [
+          {
+            "target": "exit_code",
+            "op": "eq",
+            "expected": 0
+          }
+        ],
+        "checks": [
+          "查询条件变更后展示新数据",
+          "不展示旧数据"
+        ],
+        "artifacts": [
+          "examples/report_refresh.example.py"
+        ]
+      }
+    },
+    {
+      "id": "V003",
+      "name": "代码变更范围检查",
+      "category": "constraint",
+      "required": true,
+      "timeout_seconds": 30,
+      "oracle": "项目既有质量检查规则",
+      "verify": {
+        "type": "script",
+        "cmd": [
+          "python",
+          "examples/check_amount.py"
+        ],
+        "pass": [
+          {
+            "target": "exit_code",
+            "op": "eq",
+            "expected": 0
+          }
+        ],
+        "checks": [
+          "改动范围未超过阈值",
+          "公共接口未被破坏",
+          "没有弱化断言或跳过测试"
+        ],
+        "artifacts": [
+          "examples/check_amount.py"
+        ]
+      }
+    },
+    {
+      "id": "V004",
+      "name": "相关单元测试",
+      "category": "regression",
+      "required": true,
+      "timeout_seconds": 300,
+      "oracle": "预置测试数据及原始缺陷验收规则",
+      "verify": {
+        "type": "command",
+        "cmd": [
+          "python",
+          "-c",
+          "print('ut ok')"
+        ],
+        "pass": [
+          {
+            "target": "exit_code",
+            "op": "eq",
+            "expected": 0
+          }
+        ],
+        "checks": [
+          "指定 UT 非空且通过"
+        ]
+      }
+    }
+  ]
+}

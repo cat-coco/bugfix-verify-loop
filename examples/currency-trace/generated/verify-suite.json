@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "suite_id": "OFFLINE-SYNTHETIC-TRACE",
+  "description": "仅限合成回放，模拟 INSERT_ROW 的币种覆盖缺陷。线上未启用。",
+  "verifies": [
+    {
+      "id": "EXL040203_096",
+      "name": "【即席】新增行数据追溯币种转换-入参Currency非DefaultCurrency，追溯的数据不改变Currency值",
+      "category": "fix",
+      "required": true,
+      "timeout_seconds": 15,
+      "oracle": "独立来源币种快照，按稳定来源键比较。仅限此样例假设。",
+      "verify": {
+        "type": "script",
+        "cmd": [
+          "{env.python}",
+          "check_currency.py",
+          "--case",
+          "EXL040203_096",
+          "--mode",
+          "INSERT_ROW",
+          "--endpoint",
+          "efm/adHocAnalysisService/services/adhocrun/dataTraceFacade/v1/adhoc/cell/trace",
+          "--fixtures",
+          "{config.fixtures}",
+          "--observations",
+          "{config.observations}"
+        ],
+        "pass": [
+          {
+            "target": "exit_code",
+            "op": "eq",
+            "expected": 0
+          }
+        ],
+        "checks": [
+          "独立来源样本有效，币种可区分",
+          "登录和两项权限已确认，实际请求与样本匹配",
+          "接口业务成功且结果完整",
+          "逐键核对返回来源行及其原币种"
+        ],
+        "artifacts": [
+          "check_currency.py",
+          "{config.fixtures}/EXL040203_096.json"
+        ]
+      }
+    },
+    {
+      "id": "EXL040203_097",
+      "name": "【即席】新增sheet页数据追溯币种转换-入参Currency非DefaultCurrency，追溯的数据不改变Currency值",
+      "category": "regression",
+      "required": true,
+      "timeout_seconds": 15,
+      "oracle": "独立来源币种快照，按稳定来源键比较。仅限此样例假设。",
+      "verify": {
+        "type": "script",
+        "cmd": [
+          "{env.python}",
+          "check_currency.py",
+          "--case",
+          "EXL040203_097",
+          "--mode",
+          "NEW_SHEET",
+          "--endpoint",
+          "efm/adHocAnalysisService/services/adhocrun/dataTraceFacade/v1/adhoc/cell/trace",
+          "--fixtures",
+          "{config.fixtures}",
+          "--observations",
+          "{config.observations}"
+        ],
+        "pass": [
+          {
+            "target": "exit_code",
+            "op": "eq",
+            "expected": 0
+          }
+        ],
+        "checks": [
+          "独立来源样本有效，币种可区分",
+          "登录和两项权限已确认，实际请求与样本匹配",
+          "接口业务成功且结果完整",
+          "逐键核对返回来源行及其原币种"
+        ],
+        "artifacts": [
+          "check_currency.py",
+          "{config.fixtures}/EXL040203_097.json"
+        ]
+      }
+    }
+  ]
+}

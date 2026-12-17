@@ -1,0 +1,24 @@
+{
+  "missing_control": [
+    "FAIL",
+    "missing"
+  ],
+  "missing_allowed": [
+    "PASS",
+    "expected"
+  ],
+  "extra_change_allowed": [
+    "PASS",
+    "expected"
+  ],
+  "failed_first": {
+    "L1": "PASS",
+    "L2": "PASS",
+    "whole_gate": "FAIL"
+  },
+  "failed_last": {
+    "L1": "PASS",
+    "L2": "FAIL",
+    "whole_gate": "FAIL"
+  }
+}

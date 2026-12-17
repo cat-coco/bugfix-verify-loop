@@ -1,0 +1,36 @@
+{
+  "original": {
+    "callers": [
+      "preview",
+      "settle"
+    ],
+    "comparisons": [
+      [
+        "cents",
+        "GREATER_THAN",
+        "10000"
+      ]
+    ]
+  },
+  "candidate": {
+    "callers": [
+      "preview",
+      "settle"
+    ],
+    "comparisons": [
+      [
+        "cents",
+        "GREATER_THAN_EQUAL",
+        "10000"
+      ],
+      [
+        "cents",
+        "GREATER_THAN_EQUAL",
+        "500000"
+      ]
+    ]
+  },
+  "new_thresholds": [
+    500000
+  ]
+}

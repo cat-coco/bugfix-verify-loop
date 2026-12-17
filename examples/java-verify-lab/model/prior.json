@@ -1,0 +1,3 @@
+[
+  {"id":"H1","subject":"fee","rule_set":"SYNTHETIC-PAYMENTS-V1","input":{"entry":"settle","cents":500000,"corporate":false,"express":false},"reason":"教学历史样本，曾出现个人大额结算手续费被意外免除。仅据此追加输入，正确输出从当前有效规则推导。"}
+]

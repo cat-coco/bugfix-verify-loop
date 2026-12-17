@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.class
+/examples/java-verify-lab/trial-*/
+/examples/currency-trace/result-*/
+/examples/currency-trace/my-plan/
+/examples/verify-toolkit/demo/my-first-run/

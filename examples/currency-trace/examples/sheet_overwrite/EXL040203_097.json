@@ -1,0 +1,22 @@
+{
+  "case_id": "EXL040203_097",
+  "dataset": "synthetic-NEW_SHEET",
+  "request_currency": "USD",
+  "endpoint": "efm/adHocAnalysisService/services/adhocrun/dataTraceFacade/v1/adhoc/cell/trace",
+  "displayType": "NEW_SHEET",
+  "authenticated": true,
+  "can_manage_adhoc": true,
+  "can_read_data": true,
+  "business_success": true,
+  "all_pages_collected": true,
+  "sources": [
+    {
+      "source_key": "src-2",
+      "currency": "USD"
+    },
+    {
+      "source_key": "src-1",
+      "currency": "EUR"
+    }
+  ]
+}

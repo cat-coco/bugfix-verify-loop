@@ -1,0 +1,82 @@
+{
+  "preserved": {
+    "runner_gate": "PASS",
+    "observations": [
+      {
+        "case_id": "EXL040203_096",
+        "display_type": "INSERT_ROW",
+        "status": "PASS",
+        "reason": "PRESERVED",
+        "compared": 2,
+        "mismatch_count": 0
+      },
+      {
+        "case_id": "EXL040203_097",
+        "display_type": "NEW_SHEET",
+        "status": "PASS",
+        "reason": "PRESERVED",
+        "compared": 2,
+        "mismatch_count": 0
+      }
+    ]
+  },
+  "row_overwrite": {
+    "runner_gate": "FAIL",
+    "observations": [
+      {
+        "case_id": "EXL040203_096",
+        "display_type": "INSERT_ROW",
+        "status": "FAIL",
+        "reason": "CURRENCY_CHANGED",
+        "compared": 2,
+        "mismatch_count": 1
+      },
+      {
+        "case_id": "EXL040203_097",
+        "display_type": "NEW_SHEET",
+        "status": "PASS",
+        "reason": "PRESERVED",
+        "compared": 2,
+        "mismatch_count": 0
+      }
+    ]
+  },
+  "sheet_overwrite": {
+    "runner_gate": "FAIL",
+    "observations": [
+      {
+        "case_id": "EXL040203_096",
+        "display_type": "INSERT_ROW",
+        "status": "PASS",
+        "reason": "PRESERVED",
+        "compared": 2,
+        "mismatch_count": 0
+      },
+      {
+        "case_id": "EXL040203_097",
+        "display_type": "NEW_SHEET",
+        "status": "FAIL",
+        "reason": "CURRENCY_CHANGED",
+        "compared": 2,
+        "mismatch_count": 1
+      }
+    ]
+  },
+  "no_access": {
+    "runner_gate": "FAIL",
+    "observations": [
+      {
+        "case_id": "EXL040203_096",
+        "display_type": "INSERT_ROW",
+        "status": "BLOCKED",
+        "reason": "ACCESS_NOT_CONFIRMED"
+      },
+      {
+        "case_id": "EXL040203_097",
+        "display_type": "NEW_SHEET",
+        "status": "BLOCKED",
+        "reason": "ACCESS_NOT_CONFIRMED"
+      }
+    ]
+  }
+}

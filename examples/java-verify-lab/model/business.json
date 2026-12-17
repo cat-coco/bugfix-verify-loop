@@ -1,0 +1,16 @@
+{
+  "rule_set": "SYNTHETIC-PAYMENTS-V1",
+  "subject": "fee",
+  "description": "以分为单位。仅企业普通通道满 10000 分免 60 分手续费。净额等于交易额减手续费。",
+  "valid_cents": [60, 10000000],
+  "threshold": 10000,
+  "dimensions": {"corporate":[false,true],"express":[false,true]},
+  "decision_table": [
+    {"id":"K1", "when":{"corporate":true,"express":false,"at_least_threshold":true}, "fee":0},
+    {"id":"K2", "when":{"corporate":false}, "fee":60},
+    {"id":"K3", "when":{"corporate":true,"express":true}, "fee":60},
+    {"id":"K4", "when":{"corporate":true,"express":false,"at_least_threshold":false}, "fee":60}
+  ],
+  "observable": ["json.data.fee","json.data.net"],
+  "observation_rule":"net = cents - fee"
+}

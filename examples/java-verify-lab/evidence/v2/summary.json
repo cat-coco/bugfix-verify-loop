@@ -1,0 +1,182 @@
+{
+  "scope": "synthetic Java fee model only",
+  "plans": 48,
+  "versions": {
+    "original": {
+      "runner_gate": "FAIL",
+      "failed": [
+        "V001",
+        "V019"
+      ],
+      "repro_only": [
+        "V001"
+      ],
+      "grid": [
+        "V001",
+        "V019"
+      ],
+      "rule_violations": [
+        {
+          "input": {
+            "entry": "preview",
+            "cents": 10000,
+            "corporate": true,
+            "express": false
+          },
+          "rule": "K1"
+        },
+        {
+          "input": {
+            "entry": "settle",
+            "cents": 10000,
+            "corporate": true,
+            "express": false
+          },
+          "rule": "K1"
+        }
+      ],
+      "java_sha256": "7dbcc6735b07772e8ea8ac17d03f8b6bcd78fe5836af6c44df22ffe37c2f5d64",
+      "report_sha256": "cddc904618bab5751b9b93420da28adcf96dd5038f150fa0b754ed394093ff8a"
+    },
+    "large": {
+      "runner_gate": "FAIL",
+      "failed": [
+        "V025",
+        "V030",
+        "V031",
+        "V033",
+        "V034",
+        "V035",
+        "V037",
+        "V042",
+        "V044",
+        "V045",
+        "V046",
+        "V048"
+      ],
+      "repro_only": [],
+      "grid": [],
+      "rule_violations": [
+        {
+          "input": {
+            "entry": "settle",
+            "cents": 500000,
+            "corporate": false,
+            "express": false
+          },
+          "rule": "K2"
+        },
+        {
+          "input": {
+            "entry": "preview",
+            "cents": 500000,
+            "corporate": false,
+            "express": false
+          },
+          "rule": "K2"
+        },
+        {
+          "input": {
+            "entry": "preview",
+            "cents": 500000,
+            "corporate": false,
+            "express": true
+          },
+          "rule": "K2"
+        },
+        {
+          "input": {
+            "entry": "preview",
+            "cents": 500000,
+            "corporate": true,
+            "express": true
+          },
+          "rule": "K3"
+        },
+        {
+          "input": {
+            "entry": "preview",
+            "cents": 500001,
+            "corporate": false,
+            "express": false
+          },
+          "rule": "K2"
+        },
+        {
+          "input": {
+            "entry": "preview",
+            "cents": 500001,
+            "corporate": false,
+            "express": true
+          },
+          "rule": "K2"
+        },
+        {
+          "input": {
+            "entry": "preview",
+            "cents": 500001,
+            "corporate": true,
+            "express": true
+          },
+          "rule": "K3"
+        },
+        {
+          "input": {
+            "entry": "settle",
+            "cents": 500000,
+            "corporate": false,
+            "express": true
+          },
+          "rule": "K2"
+        },
+        {
+          "input": {
+            "entry": "settle",
+            "cents": 500000,
+            "corporate": true,
+            "express": true
+          },
+          "rule": "K3"
+        },
+        {
+          "input": {
+            "entry": "settle",
+            "cents": 500001,
+            "corporate": false,
+            "express": false
+          },
+          "rule": "K2"
+        },
+        {
+          "input": {
+            "entry": "settle",
+            "cents": 500001,
+            "corporate": false,
+            "express": true
+          },
+          "rule": "K2"
+        },
+        {
+          "input": {
+            "entry": "settle",
+            "cents": 500001,
+            "corporate": true,
+            "express": true
+          },
+          "rule": "K3"
+        }
+      ],
+      "java_sha256": "505dd625223bb461cbe6979d14f4fc46d287d6d408eb193c862a8e661d464a18",
+      "report_sha256": "cea37f52a0d08b4ab6fc25d851641c2b13cd435e22a1178784632da5012ebcd8"
+    },
+    "reference": {
+      "runner_gate": "PASS",
+      "failed": [],
+      "repro_only": [],
+      "grid": [],
+      "rule_violations": [],
+      "java_sha256": "d769f3b9d105c9ba9a064fbb06fffc75d7b6d46fe8595987d3450524e7bb80f2",
+      "report_sha256": "e7b80a801c73ce13c22b0ffb3554f75385a7ba94ef91eab47df93c7b2e0152aa"
+    }
+  }
+}

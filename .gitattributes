@@ -1,0 +1,6 @@
+# Preserve the supplied Skill sources, including original line endings.
+skills/*/SKILL.md -text whitespace=cr-at-eol
+skills/*/scripts/*.py -text
+skills/*/references/*.json -text
+*.pdf binary
+*.xlsx binary

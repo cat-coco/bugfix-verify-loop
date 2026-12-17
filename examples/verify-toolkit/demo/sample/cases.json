@@ -1,0 +1,886 @@
+[
+  {
+    "id": "V01",
+    "obligation": "O1",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "fix",
+    "required": true,
+    "mode": "create",
+    "position": [
+      "create",
+      1,
+      1
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "A",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "before": null,
+    "expected": {
+      "message": "排除行的科目不能与该规则行数据源的科目相同",
+      "requests": 0,
+      "stored": null
+    }
+  },
+  {
+    "id": "V02",
+    "obligation": "O2",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "create",
+    "position": [
+      "create",
+      1,
+      1
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "G",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "before": null,
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": [
+            "G",
+            "D"
+          ]
+        },
+        {
+          "source": "B",
+          "exclude": [
+            "E",
+            "F"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V03",
+    "obligation": "O1",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "fix",
+    "required": true,
+    "mode": "create",
+    "position": [
+      "create",
+      1,
+      2
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "A"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "before": null,
+    "expected": {
+      "message": "排除行的科目不能与该规则行数据源的科目相同",
+      "requests": 0,
+      "stored": null
+    }
+  },
+  {
+    "id": "V04",
+    "obligation": "O2",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "create",
+    "position": [
+      "create",
+      1,
+      2
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "G"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "before": null,
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": [
+            "C",
+            "G"
+          ]
+        },
+        {
+          "source": "B",
+          "exclude": [
+            "E",
+            "F"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V05",
+    "obligation": "O1",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "fix",
+    "required": true,
+    "mode": "create",
+    "position": [
+      "create",
+      2,
+      1
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "B",
+          "F"
+        ]
+      }
+    ],
+    "before": null,
+    "expected": {
+      "message": "排除行的科目不能与该规则行数据源的科目相同",
+      "requests": 0,
+      "stored": null
+    }
+  },
+  {
+    "id": "V06",
+    "obligation": "O2",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "create",
+    "position": [
+      "create",
+      2,
+      1
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "G",
+          "F"
+        ]
+      }
+    ],
+    "before": null,
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "source": "B",
+          "exclude": [
+            "G",
+            "F"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V07",
+    "obligation": "O1",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "fix",
+    "required": true,
+    "mode": "create",
+    "position": [
+      "create",
+      2,
+      2
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "before": null,
+    "expected": {
+      "message": "排除行的科目不能与该规则行数据源的科目相同",
+      "requests": 0,
+      "stored": null
+    }
+  },
+  {
+    "id": "V08",
+    "obligation": "O2",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "create",
+    "position": [
+      "create",
+      2,
+      2
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "G"
+        ]
+      }
+    ],
+    "before": null,
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "source": "B",
+          "exclude": [
+            "E",
+            "G"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V09",
+    "obligation": "O1",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "fix",
+    "required": true,
+    "mode": "edit",
+    "position": [
+      "edit",
+      1,
+      1
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "A",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "source": "OLD",
+        "exclude": []
+      }
+    ],
+    "expected": {
+      "message": "排除行的科目不能与该规则行数据源的科目相同",
+      "requests": 0,
+      "stored": [
+        {
+          "source": "OLD",
+          "exclude": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "V10",
+    "obligation": "O2",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "edit",
+    "position": [
+      "edit",
+      1,
+      1
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "G",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "source": "OLD",
+        "exclude": []
+      }
+    ],
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": [
+            "G",
+            "D"
+          ]
+        },
+        {
+          "source": "B",
+          "exclude": [
+            "E",
+            "F"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V11",
+    "obligation": "O1",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "fix",
+    "required": true,
+    "mode": "edit",
+    "position": [
+      "edit",
+      1,
+      2
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "A"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "source": "OLD",
+        "exclude": []
+      }
+    ],
+    "expected": {
+      "message": "排除行的科目不能与该规则行数据源的科目相同",
+      "requests": 0,
+      "stored": [
+        {
+          "source": "OLD",
+          "exclude": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "V12",
+    "obligation": "O2",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "edit",
+    "position": [
+      "edit",
+      1,
+      2
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "G"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "source": "OLD",
+        "exclude": []
+      }
+    ],
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": [
+            "C",
+            "G"
+          ]
+        },
+        {
+          "source": "B",
+          "exclude": [
+            "E",
+            "F"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V13",
+    "obligation": "O1",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "fix",
+    "required": true,
+    "mode": "edit",
+    "position": [
+      "edit",
+      2,
+      1
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "B",
+          "F"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "source": "OLD",
+        "exclude": []
+      }
+    ],
+    "expected": {
+      "message": "排除行的科目不能与该规则行数据源的科目相同",
+      "requests": 0,
+      "stored": [
+        {
+          "source": "OLD",
+          "exclude": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "V14",
+    "obligation": "O2",
+    "sources": [
+      "U1",
+      "I1",
+      "K1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "edit",
+    "position": [
+      "edit",
+      2,
+      1
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "G",
+          "F"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "source": "OLD",
+        "exclude": []
+      }
+    ],
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "source": "B",
+          "exclude": [
+            "G",
+            "F"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V15",
+    "obligation": "O1",
+    "sources": [
+      "U1",
+      "I1",
+      "K1",
+      "H1"
+    ],
+    "category": "fix",
+    "required": true,
+    "mode": "edit",
+    "position": [
+      "edit",
+      2,
+      2
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "source": "OLD",
+        "exclude": []
+      }
+    ],
+    "expected": {
+      "message": "排除行的科目不能与该规则行数据源的科目相同",
+      "requests": 0,
+      "stored": [
+        {
+          "source": "OLD",
+          "exclude": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "V16",
+    "obligation": "O2",
+    "sources": [
+      "U1",
+      "I1",
+      "K1",
+      "H1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "edit",
+    "position": [
+      "edit",
+      2,
+      2
+    ],
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "E",
+          "G"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "source": "OLD",
+        "exclude": []
+      }
+    ],
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "source": "B",
+          "exclude": [
+            "E",
+            "G"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V17",
+    "obligation": "O3",
+    "sources": [
+      "K1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "create",
+    "position": null,
+    "lines": [
+      {
+        "source": "A",
+        "exclude": []
+      }
+    ],
+    "before": null,
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "V18",
+    "obligation": "O4",
+    "sources": [
+      "K1",
+      "I1"
+    ],
+    "category": "regression",
+    "required": true,
+    "mode": "edit",
+    "position": null,
+    "lines": [
+      {
+        "source": "A",
+        "exclude": [
+          "B"
+        ]
+      },
+      {
+        "source": "B",
+        "exclude": [
+          "C"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "source": "OLD",
+        "exclude": []
+      }
+    ],
+    "expected": {
+      "message": "保存成功",
+      "requests": 1,
+      "stored": [
+        {
+          "source": "A",
+          "exclude": [
+            "B"
+          ]
+        },
+        {
+          "source": "B",
+          "exclude": [
+            "C"
+          ]
+        }
+      ]
+    }
+  }
+]
